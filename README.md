@@ -69,31 +69,33 @@ Buddy reading without spoilers. Leave notes in the margins of the book you read 
 
 <table>
 <tr>
-<td align="center" width="20%">
-<a href="https://vexidi.vazac.dev"><img src="assets/icons/vexidi.png" width="88" alt="" /><br /><b>Vexidi</b></a><br />
-<sub>48 mini-games in one app, with streaks and pets</sub><br />
-<a href="https://play.google.com/store/apps/details?id=com.vexidi.app"><img src="https://img.shields.io/badge/Google%20Play-live-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Vexidi on Google Play" /></a>
+<td align="center" valign="top" width="20%">
+<p><a href="https://vexidi.vazac.dev"><img src="assets/icons/vexidi.png" width="80" alt="" /></a></p>
+<p><a href="https://vexidi.vazac.dev"><b>Vexidi</b></a><br /><sub>48 mini-games in one app, with streaks and pets</sub></p>
 </td>
-<td align="center" width="20%">
-<a href="https://dicefort.vazac.dev"><img src="assets/icons/dicefort.png" width="88" alt="" /><br /><b>Dice Fort</b></a><br />
-<sub>Dice roguelike with idle base building</sub><br />
-<img src="https://img.shields.io/badge/Expo-Android-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo, Android" />
+<td align="center" valign="top" width="20%">
+<p><a href="https://dicefort.vazac.dev"><img src="assets/icons/dicefort.png" width="80" alt="" /></a></p>
+<p><a href="https://dicefort.vazac.dev"><b>Dice Fort</b></a><br /><sub>Dice roguelike with idle base building</sub></p>
 </td>
-<td align="center" width="20%">
-<a href="https://gemworks.vazac.dev"><img src="assets/icons/gemworks.png" width="88" alt="" /><br /><b>Gemworks</b></a><br />
-<sub>Mine gems, then sort them from a 3D pile</sub><br />
-<img src="https://img.shields.io/badge/Godot-Android-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot, Android" />
+<td align="center" valign="top" width="20%">
+<p><a href="https://gemworks.vazac.dev"><img src="assets/icons/gemworks.png" width="80" alt="" /></a></p>
+<p><a href="https://gemworks.vazac.dev"><b>Gemworks</b></a><br /><sub>Mine gems, then sort them from a 3D pile</sub></p>
 </td>
-<td align="center" width="20%">
-<a href="https://miniz.vazac.dev"><img src="assets/icons/miniz.png" width="88" alt="" /><br /><b>MiniZ</b></a><br />
-<sub>Top-down zombie extraction shooter</sub><br />
-<img src="https://img.shields.io/badge/Godot-Android-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot, Android" />
+<td align="center" valign="top" width="20%">
+<p><a href="https://miniz.vazac.dev"><img src="assets/icons/miniz.png" width="80" alt="" /></a></p>
+<p><a href="https://miniz.vazac.dev"><b>MiniZ</b></a><br /><sub>Top-down zombie extraction shooter</sub></p>
 </td>
-<td align="center" width="20%">
-<img src="assets/icons/dronefront.png" width="88" alt="" /><br /><b>DroneFront</b><br />
-<sub>Idle drone-fleet game</sub><br />
-<img src="https://img.shields.io/badge/in%20development-Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="In development, Godot" />
+<td align="center" valign="top" width="20%">
+<p><img src="assets/icons/dronefront.png" width="80" alt="" /></p>
+<p><b>DroneFront</b><br /><sub>Idle drone-fleet game</sub></p>
 </td>
+</tr>
+<tr>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.vexidi.app"><img src="https://img.shields.io/badge/Expo-Google%20Play-3DDC84?style=flat-square&logo=expo&logoColor=white&labelColor=30363D" alt="Expo, Google Play" /></a></td>
+<td align="center"><img src="https://img.shields.io/badge/Expo-Android-2F81F7?style=flat-square&logo=expo&logoColor=white&labelColor=30363D" alt="Expo, Android" /></td>
+<td align="center"><img src="https://img.shields.io/badge/Godot-Android-2F81F7?style=flat-square&logo=godotengine&logoColor=white&labelColor=30363D" alt="Godot, Android" /></td>
+<td align="center"><img src="https://img.shields.io/badge/Godot-Android-2F81F7?style=flat-square&logo=godotengine&logoColor=white&labelColor=30363D" alt="Godot, Android" /></td>
+<td align="center"><img src="https://img.shields.io/badge/Godot-In%20development-6E7781?style=flat-square&logo=godotengine&logoColor=white&labelColor=30363D" alt="Godot, In development" /></td>
 </tr>
 </table>
 
