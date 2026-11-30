@@ -30,7 +30,7 @@ More about me and my work at **[vazac.dev](https://vazac.dev)**.
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/loglooker.png" width="32" alt="" /> [LogLooker](https://github.com/PsyChonek/LogLooker)
+### <img src="assets/icons/loglooker.png" width="32" align="absmiddle" alt="" /> [LogLooker](https://github.com/PsyChonek/LogLooker)
 Fast desktop log viewer. Pulls logs from many services, caches them compressed and searches across all of them in one timeline. Narrow results step by step and chart any number a regex can capture.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![winget](https://img.shields.io/badge/winget-PsyChonek.LogLooker-0078D4?style=flat-square&logo=windows&logoColor=white)
@@ -38,7 +38,7 @@ Fast desktop log viewer. Pulls logs from many services, caches them compressed a
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/sqlplan.png" width="32" alt="" /> [SQL Plan For Dummies](https://github.com/PsyChonek/SqlPlanForDummies)
+### <img src="assets/icons/sqlplan.png" width="32" align="absmiddle" alt="" /> [SQL Plan For Dummies](https://github.com/PsyChonek/SqlPlanForDummies)
 SQL Server execution plans you can actually read. Interactive plan graph, automatic warnings for scans, spills and bad estimates, plan comparison, a SQL editor and an Extended Events analyzer.
 
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) ![D3](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white) ![winget](https://img.shields.io/badge/winget-PsyChonek.SqlPlanForDummies-0078D4?style=flat-square&logo=windows&logoColor=white)
@@ -48,7 +48,7 @@ SQL Server execution plans you can actually read. Interactive plan graph, automa
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/clusto.png" width="32" alt="" /> [Clusto](https://clusto.app)
+### <img src="assets/icons/clusto.png" width="32" align="absmiddle" alt="" /> [Clusto](https://clusto.app)
 Run Claude Code, Codex and OpenCode on your own server and pick the session up from desktop, phone or browser. Persistent sessions, scheduled tasks, agent teams and optional multi-node clustering.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
@@ -56,7 +56,7 @@ Run Claude Code, Codex and OpenCode on your own server and pick the session up f
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/bookties.png" width="32" alt="" /> [Bookties](https://bookties.app)
+### <img src="assets/icons/bookties.png" width="32" align="absmiddle" alt="" /> [Bookties](https://bookties.app)
 Buddy reading without spoilers. Leave notes in the margins of the book you read with friends; each note unlocks only when they reach that chapter.
 
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) [![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.bookties.app) [![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6817229572)
