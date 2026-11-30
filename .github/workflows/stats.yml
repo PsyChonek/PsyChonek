@@ -1,0 +1,35 @@
+name: Stat cards
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    # Public repo: GitHub-hosted runner only, never self-hosted.
+    runs-on: ubuntu-latest
+    # STATS_TOKEN: fine-grained PAT, read-only Metadata on all repos (user + Appsibly).
+    # Without it the job skips and the committed cards stay as they are.
+    env:
+      GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.GH_TOKEN != ''
+      - uses: actions/setup-python@v5
+        if: env.GH_TOKEN != ''
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/build_stats.py
+        if: env.GH_TOKEN != ''
+      - name: Commit updated cards
+        if: env.GH_TOKEN != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --cached --quiet || git commit -m "chore: refresh stat cards"
+          git push
