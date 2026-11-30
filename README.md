@@ -129,8 +129,8 @@ I co-founded **[Appsibly](https://appsibly.com)** with two partners. We build cu
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PsyChonek/PsyChonek/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/PsyChonek/PsyChonek/output/snake-light.svg" width="100%" alt="Snake eating my contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PsyChonek/PsyChonek/refs/heads/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/PsyChonek/PsyChonek/refs/heads/output/snake-light.svg" width="100%" alt="Snake eating my contribution graph" />
   </picture>
 </p>
 
