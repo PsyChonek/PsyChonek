@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6250d6,50:c13fb5,100:12b5cb&height=200&section=header&text=Daniel%20Va%C5%BEa%C4%8D&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Co-founder%20of%20Appsibly%20%C2%B7%20apps%2C%20games%20and%20dev%20tools&descSize=18&descAlignY=58&animation=fadeIn" alt="Daniel Vazač, co-founder of Appsibly" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6250d6,50:c13fb5,100:12b5cb&height=200&section=header&text=Daniel%20Vaza%C4%8D&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Co-founder%20of%20Appsibly%20%C2%B7%20apps%2C%20games%20and%20dev%20tools&descSize=18&descAlignY=58&animation=fadeIn" alt="Daniel Vazač, co-founder of Appsibly" width="100%" />
 
 <a href="https://vazac.dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=9085E9&center=true&vCenter=true&width=640&lines=Co-founder+of+Appsibly;I+build+and+ship+apps%2C+games+and+dev+tools;C%23+%2F+.NET%2C+Rust%2C+TypeScript%2C+Godot;Based+in+Plze%C5%88%2C+Czech+Republic" alt="Co-founder of Appsibly. I build and ship apps, games and dev tools." />
